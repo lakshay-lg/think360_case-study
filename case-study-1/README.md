@@ -1,10 +1,3 @@
----
-title: "NER Model Validation & Retraining Pipeline"
-subtitle: "Think360 Internship Case Study 1 — Design Document"
-author: "Lakshay"
-date: "April 2026"
----
-
 ## 1. Problem Framing
 
 Think360 runs roughly ten Named Entity Recognition (NER) models in production across BFSI document families — bank statements, KYC documents, loan applications, ITRs, GST returns, contracts, payslips. Two interlocking pain points are growing as the model count grows:
