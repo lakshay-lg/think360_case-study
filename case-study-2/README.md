@@ -1,13 +1,3 @@
----
-title: "Think360 Case Study 2 — Hierarchical Document Classifier Redesign"
-subtitle: "Replacing a flat 50+ category classifier with a hierarchy-aware, latency-first system"
-author: "Lakshay (ce1230637@iitd.ac.in)"
-date: "April 2026"
-geometry: margin=1in
-fontsize: 11pt
-papersize: letter
----
-
 # 1. Problem Framing
 
 ## 1.1 The system as it stands
